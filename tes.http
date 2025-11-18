@@ -1,0 +1,27 @@
+### Lihat semua dokter
+GET http://localhost:3000/dokter
+
+### Tambah dokter
+POST http://localhost:3000/dokter
+Content-Type: application/json
+
+{
+  "id": 1,
+  "nama": "Dr. Andi",
+  "jk": "L"
+}
+
+### Lihat dokter berdasarkan ID
+GET http://localhost:3000/dokter/1
+
+### Update data dokter
+PUT http://localhost:3000/dokter/1
+Content-Type: application/json
+
+{
+  "nama": "Dr. Andi Saputra",
+  "jk": "L"
+}
+
+### Hapus dokter
+DELETE http://localhost:3000/dokter/1
